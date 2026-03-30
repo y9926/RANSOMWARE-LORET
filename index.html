@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAMBAR.JPEG</title>
+    <style>
+        body { background: #000; color: #ff0000; font-family: monospace; text-align: center; padding: 50px 20px; overflow: hidden; }
+        .logo { width: 100px; border-radius: 50%; border: 2px solid #ff0000; box-shadow: 0 0 20px #ff0000; }
+        h1 { font-size: 20px; letter-spacing: 2px; }
+        input { background: #111; border: 1px solid #ff0000; color: #fff; padding: 15px; width: 80%; text-align: center; margin-top: 20px; border-radius: 5px; }
+        button { background: #ff0000; color: #000; border: none; padding: 15px 30px; font-weight: bold; margin-top: 20px; width: 85%; cursor: pointer; border-radius: 5px; }
+        .info { color: #555; margin-top: 30px; font-size: 12px; }
+    </style>
+</head>
+<body oncontextmenu="return false;">
+
+    <img src="https://i.ibb.co/KjgDWppJ/file-0000000092f871faac2fba636ede8848.png" class="logo">
+    <h1>PERANGKAT TERKUNCI BY ROXER</h1>
+    <p style="color:#fff;">Password? Dm my tele @janzz</p>
+
+    <input type="password" id="passInput" placeholder="Masukkan Password">
+    <br>
+    <button onclick="checkPass()">UNLOCK 🔓🔑</button>
+
+    <div class="info">
+        (RANSOMWARE LORET)
+    </div>
+
+<script>
+    // 1. ANTI-CLOSE (Bikin Target Susah Keluar/Back)
+    window.onbeforeunload = function() {
+        return "DATA AKAN HILANG JIKA KELUAR!";
+    };
+
+    // 2. FULLSCREEN TRICK (Biar Gak Kelihatan Tab Browsernya)
+    document.addEventListener("click", function() {
+        document.documentElement.requestFullscreen();
+    });
+
+    // 3. LOGIC PASSWORD
+    function checkPass() {
+        let p = document.getElementById("passInput").value;
+        if (p === "666") {
+            alert("SISTEM DIBUKA! SILAHKAN KELUAR.");
+            window.onbeforeunload = null; // Matiin proteksi keluar
+            window.location.href = "https://google.com"; // Redirect ke luar
+        } else {
+            alert("⚠️SALAH⚠️");
+            document.getElementById("passInput").value = "";
+        }
+    }
+
+    // 4. PREVENT BACK BUTTON
+    history.pushState(null, null, location.href);
+    window.onpopstate = function() {
+        history.go(1);
+    };
+</script>
+</body>
+</html>
